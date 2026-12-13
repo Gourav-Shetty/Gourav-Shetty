@@ -1,65 +1,30 @@
 # Setup - Gourav-Shetty/Gourav-Shetty
 
-Everything here is ready to push. After that, the animations keep themselves up to date.
+The README is pushed and working. This file covers the moving parts.
 
-## 1. Push the files
-
-Clone your profile repo (or use your existing clone) and copy everything from this
-folder into it, keeping the structure:
+## What's in here
 
 ```
 Gourav-Shetty/
-├── README.md
-├── assets/
-│   ├── hero.svg
-│   └── divider.svg
+├── README.md              mario banner + pacman graph + stack + featured work
 ├── optional/
-│   └── metrics-section.md
+│   └── metrics-section.md optional metrics card snippet
 └── .github/
     └── workflows/
-        ├── snake.yml
-        ├── pacman.yml
-        └── metrics.yml     (optional, see step 4)
+        ├── pacman.yml     regenerates the pacman graph daily
+        └── metrics.yml    optional, manual-only until you add a token
 ```
 
-Then:
+## Pacman contribution graph
 
-```bash
-git add .
-git commit -m "animated profile README"
-git push
-```
-
-Once pushed, the README will render the animated hero, divider and typing line
-immediately. The snake and pacman images stay blank until step 2 runs once.
-
-## 2. Turn on the contribution animations
-
-The two workflows in `.github/workflows/` generate the snake and pacman SVGs and
-push them to their own branches (`output-snake`, `output-pacman`).
-
-- They run on every push to `main` and daily at midnight UTC, so the first push
-  should trigger them automatically.
-- Or run them by hand: Actions tab → "generate snake" → Run workflow (same for
-  "generate pacman").
-- First run takes a few minutes. When the branches appear, refresh your profile.
-
-Check: `https://github.com/Gourav-Shetty/Gourav-Shetty/tree/output-snake`
+`pacman.yml` regenerates the animation daily and pushes it to the
+`output-pacman` branch. It runs on every push to `main` too, and can be
+triggered by hand: Actions tab → "generate pacman" → Run workflow.
 
 Note: GitHub disables scheduled workflows after ~60 days of repo inactivity.
-If the animations freeze, open the Actions tab and click "Enable workflow".
+If the animation freezes, open the Actions tab and click "Enable workflow".
 
-## 3. Customize
-
-| What | Where |
-|---|---|
-| Snake colors | `.github/workflows/snake.yml` - `color_snake`, `color_dots` |
-| Terminal text in hero | `assets/hero.svg` - the `<text>` lines |
-| Typing lines | the `lines=` list in the typing SVG URL in `README.md` |
-| Stats theme | the `bg_color` / `title_color` params in `README.md` |
-| Contact badges | the commented block at the bottom of `README.md` |
-
-## 4. Optional: metrics
+## Optional: metrics
 
 `lowlighter/metrics` makes the fanciest stats card (terminal template + 3D
 commit calendar). It needs a personal access token:
@@ -70,14 +35,17 @@ commit calendar). It needs a personal access token:
    `Contents: Read and write`
 3. In the profile repo: Settings → Secrets and variables → Actions →
    New repository secret → name it `METRICS_TOKEN`
-4. Keep `.github/workflows/metrics.yml`, push, run the "generate metrics"
-   workflow once
+4. Run the "generate metrics" workflow once (Actions tab)
 5. Paste `optional/metrics-section.md` into `README.md` where you want the card
+6. Optional: uncomment the schedule in `metrics.yml` so it refreshes itself
 
-If you don't want it, just delete `metrics.yml` and `optional/`.
+If you don't want it, delete `metrics.yml` and `optional/`.
 
-## 5. Local preview
+## Customize
 
-Open `assets/hero.svg` in a browser (animations only play in a browser, not in
-an editor preview pane). The README itself can be previewed with any markdown
-viewer, though GitHub-hosted images only load online.
+| What | Where |
+|---|---|
+| Banner | the mario `<img>` at the top of `README.md` |
+| Pacman colors | `.github/workflows/pacman.yml` (theme options in the action docs) |
+| Stats theme | the `bg_color` / `title_color` params in `README.md` |
+| Contact badges | the `## contact` section in `README.md` |
