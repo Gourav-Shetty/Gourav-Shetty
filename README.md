@@ -27,6 +27,19 @@ open to internships & cool projects
 
 ## stack
 
+<div align="center">
+
+<img src="./assets/tech-typescript.svg" width="52" alt="TypeScript" />
+<img src="./assets/tech-javascript.svg" width="52" alt="JavaScript" />
+<img src="./assets/tech-python.svg" width="52" alt="Python" />
+<img src="./assets/tech-react.svg" width="52" alt="React" />
+<img src="./assets/tech-nextjs.svg" width="52" alt="Next.js" />
+<img src="./assets/tech-nodejs.svg" width="52" alt="Node.js" />
+<img src="./assets/tech-fastapi.svg" width="52" alt="FastAPI" />
+<img src="./assets/tech-pytorch.svg" width="52" alt="PyTorch" />
+
+</div>
+
 | languages | frontend | backend & data | AI / ML | tools & cloud |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="https://skillicons.dev/icons?i=ts,js,py,html,css&perline=3" width="150" alt="TypeScript, JavaScript, Python, HTML, CSS" /> | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs&perline=3" width="150" alt="React, Next.js, Vite, Tailwind, Three.js" /> | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,mongodb,sqlite,firebase&perline=3" width="150" alt="Node.js, Express, FastAPI, Flask, MongoDB, SQLite, Firebase" /> | <img src="https://skillicons.dev/icons?i=pytorch,sklearn&perline=3" width="150" alt="PyTorch, scikit-learn" /><br>`Flower · MediaPipe · Gemini` | <img src="https://skillicons.dev/icons?i=git,github,raspberrypi,aws,docker&perline=3" width="150" alt="Git, GitHub, Raspberry Pi, AWS, Docker" /> |
