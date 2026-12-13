@@ -85,14 +85,9 @@ open to internships & cool projects
 
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/235294002-8aafea24-3179-45af-91d9-412ad7ff5359.gif" width="64" />
-<img src="https://user-images.githubusercontent.com/74038190/235294007-de441046-823e-4eff-89bf-d4df52858b65.gif" width="64" />
-<img src="https://user-images.githubusercontent.com/74038190/235294008-ed8de58b-d4d0-4790-aa81-a39fdc8a1e50.gif" width="64" />
-<img src="https://user-images.githubusercontent.com/74038190/235294009-98ca7572-795f-4056-b2c1-ccbde3f2982e.gif" width="64" />
-<img src="https://user-images.githubusercontent.com/74038190/235294016-6556559a-ed58-4ca6-a4c9-c307cbe0b6b7.gif" width="64" />
-<img src="https://user-images.githubusercontent.com/74038190/235294010-ec412ef5-e3da-4efa-b1d4-0ab4d4638755.gif" width="64" />
-<img src="https://user-images.githubusercontent.com/74038190/235294011-b8074c31-9097-4a65-a594-4151b58743a8.gif" width="64" />
-<img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="64" />
+<a href="https://github.com/Gourav-Shetty"><img src="./assets/social-github.svg" width="56" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/gourav-shetty-4368b028a"><img src="./assets/social-linkedin.svg" width="56" alt="LinkedIn" /></a>
+<a href="mailto:shettygourav1@gmail.com"><img src="./assets/social-email.svg" width="56" alt="Email" /></a>
 
 <a href="https://github.com/Gourav-Shetty"><img src="https://img.shields.io/badge/GitHub-Gourav--Shetty-0D1117?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub" /></a>
 <a href="https://linkedin.com/in/gourav-shetty-4368b028a"><img src="https://img.shields.io/badge/LinkedIn-gourav--shetty-0D1117?style=for-the-badge&logo=linkedin&logoColor=39FF14" alt="LinkedIn" /></a>
