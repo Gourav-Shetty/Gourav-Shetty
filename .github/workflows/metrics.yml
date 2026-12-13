@@ -1,0 +1,35 @@
+name: generate metrics
+
+# OPTIONAL - needs a token first, see SETUP.md
+# runs only when you trigger it manually, so it never fails on push
+on:
+  workflow_dispatch:
+  # uncomment after adding METRICS_TOKEN:
+  # schedule:
+  #   - cron: "0 */12 * * *"
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: generate metrics svg
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Gourav-Shetty
+          template: terminal
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Kolkata
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 8
+          plugin_languages_threshold: 0%
+          plugin_habits: yes
+          plugin_habits_charts_type: chartist

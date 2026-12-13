@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="terminal: $ whoami, Gourav Shetty - linux daily driver, self-hosting everything">
+  <defs>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39FF14" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#39FF14" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#39FF14" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="0.5" cy="0" r="1">
+      <stop offset="0" stop-color="#39FF14" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#39FF14" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Consolas, 'JetBrains Mono', 'Cascadia Code', monospace; font-size: 14px; }
+      .name { font-family: ui-monospace, SFMono-Regular, Consolas, 'JetBrains Mono', 'Cascadia Code', monospace; font-size: 19px; font-weight: 700; fill: #39FF14; }
+      .p { fill: #2EA043; }
+      .c { fill: #C9E6C9; }
+      .o { fill: #6E8F6E; }
+      .win { fill: #0A0F0A; stroke: #1E3320; stroke-width: 1; }
+      .bar { fill: #111A11; }
+      .dot1 { fill: #17301A; }
+      .dot2 { fill: #17301A; }
+      .dot3 { fill: #39FF14; }
+      .line { clip-path: inset(0 100% 0 0); animation: type 0.55s steps(30) forwards; }
+      .l1 { animation-delay: 0.2s; }
+      .l2 { animation-delay: 0.8s; }
+      .l3 { animation-delay: 1.4s; }
+      .l4 { animation-delay: 2.0s; }
+      .l5 { animation-delay: 2.6s; }
+      .l6 { animation-delay: 3.2s; }
+      .l7 { animation-delay: 3.8s; }
+      @keyframes type { to { clip-path: inset(0 0 0 0); } }
+      .cur { fill: #39FF14; opacity: 0; animation: blink 1.1s steps(1) 4.4s infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .scan { animation: sweep 7s linear 1.5s infinite; opacity: 0.55; }
+      @keyframes sweep { from { transform: translateY(-90px); } to { transform: translateY(260px); } }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="280" fill="#0D1117"/>
+  <rect x="0" y="0" width="900" height="140" fill="url(#topGlow)"/>
+
+  <rect class="win" x="24" y="20" width="852" height="240" rx="14"/>
+  <path class="bar" d="M24 34 a14 14 0 0 1 14 -14 h824 a14 14 0 0 1 14 14 v22 h-852 z"/>
+  <line x1="24" y1="56" x2="876" y2="56" stroke="#1E3320" stroke-width="1"/>
+  <circle class="dot1" cx="48" cy="38" r="5"/>
+  <circle class="dot2" cx="68" cy="38" r="5"/>
+  <circle class="dot3" cx="88" cy="38" r="5"/>
+
+  <text class="mono line l1" x="48" y="86"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text>
+  <text class="name line l2" x="48" y="112" filter="url(#glow)">Gourav Shetty</text>
+  <text class="mono line l3" x="48" y="138"><tspan class="p">$ </tspan><tspan class="c">cat ~/vibes.txt</tspan></text>
+  <text class="mono line l4" x="48" y="164"><tspan class="o">linux daily driver · self-hosting everything</tspan></text>
+  <text class="mono line l5" x="48" y="190"><tspan class="p">$ </tspan><tspan class="c">./status.sh</tspan></text>
+  <text class="mono line l6" x="48" y="216"><tspan class="o">● online · Bengaluru, IN · open to collabs</tspan></text>
+  <text class="mono line l7" x="48" y="242"><tspan class="p">$</tspan></text>
+  <rect class="cur" x="64" y="229" width="9" height="17"/>
+
+  <rect class="scan" x="24" y="0" width="852" height="90" fill="url(#scanGrad)"/>
+</svg>
