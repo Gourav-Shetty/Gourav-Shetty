@@ -22,7 +22,6 @@ open to internships & cool projects
 
 - 🎓 BE Information Science & Engineering, The Oxford College of Engineering (VTU) · 2023-2027
 - 🛠️ I build full-stack apps with AI/ML wired in - from edge devices to dashboards
-- 🏆 3rd place, OXY-HACK 2026 - AI & Automation track, 62+ teams
 - 🌱 Currently learning Docker, cloud and ML simultaneously
 
 ## stack
