@@ -29,14 +29,14 @@ open to internships & cool projects
 
 <div align="center">
 
-<img src="./assets/tech-typescript.svg" width="52" alt="TypeScript" />
-<img src="./assets/tech-javascript.svg" width="52" alt="JavaScript" />
-<img src="./assets/tech-python.svg" width="52" alt="Python" />
-<img src="./assets/tech-react.svg" width="52" alt="React" />
-<img src="./assets/tech-nextjs.svg" width="52" alt="Next.js" />
-<img src="./assets/tech-nodejs.svg" width="52" alt="Node.js" />
-<img src="./assets/tech-fastapi.svg" width="52" alt="FastAPI" />
-<img src="./assets/tech-pytorch.svg" width="52" alt="PyTorch" />
+<img src="./assets/tech-typescript.svg" width="60" alt="TypeScript" />
+<img src="./assets/tech-javascript.svg" width="60" alt="JavaScript" />
+<img src="./assets/tech-python.svg" width="60" alt="Python" />
+<img src="./assets/tech-react.svg" width="60" alt="React" />
+<img src="./assets/tech-nextjs.svg" width="60" alt="Next.js" />
+<img src="./assets/tech-nodejs.svg" width="60" alt="Node.js" />
+<img src="./assets/tech-fastapi.svg" width="60" alt="FastAPI" />
+<img src="./assets/tech-pytorch.svg" width="60" alt="PyTorch" />
 
 </div>
 
