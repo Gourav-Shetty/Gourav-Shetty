@@ -8,7 +8,7 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%" alt="mario banner" />
 
-### Gourav R Shetty
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=50&duration=4000&pause=300&color=39FF14&center=true&vCenter=true&multiline=true&repeat=false&random=false&width=1300&height=140&lines=Hello+hello;I'm+Gourav%2C+a+full-stack+dev+and+AI%2FML+builder+%E2%9C%A6)](https://git.io/typing-svg)
 
 `full-stack` · `AI/ML` · `edge computing` · Bengaluru, India
 
